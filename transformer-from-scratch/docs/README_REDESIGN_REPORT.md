@@ -51,7 +51,3 @@ Scratch-trained PyTorch encoder–decoder for English-to-Hindi translation, with
 > https://github.com/KeshavKandoi/Transformer
 
 The current project title is **Transformer**, matching the browser and GitHub repository. No remote changes or publications were made.
-
-## Reproducibility note
-
-The reported evaluation results apply to the frozen checkpoint and its associated dataset. Future dataset changes should be evaluated separately to preserve the reproducibility of the original experiments.
